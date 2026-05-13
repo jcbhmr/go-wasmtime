@@ -1,0 +1,12 @@
+github.com/jcbhmr/go-crossexec v1.0.0 h1:wvR0+6WYUwa4PbuSBy6La4QrbAiRxvSqBLuztjYSTdA=
+github.com/jcbhmr/go-crossexec v1.0.0/go.mod h1:e3yhIprrwv4gExq7bgnu0vN+2WfnrM5QZDHTAQlYJ5c=
+github.com/jcbhmr/go-exec v1.0.0 h1:/3T09q88G5/HDscM+gT8ZqLI/SHiKgx59kfP1xLJdK4=
+github.com/jcbhmr/go-exec v1.0.0/go.mod h1:M2/K5vlGuEixRqazWM/a6j3cw5SjylX4Vrrm6zPtW0U=
+github.com/ulikunitz/lz v0.6.11 h1:KX3Wk0shhb9X7xo0gjmjGYgqOJ22ykxVmnvt6rBaG6E=
+github.com/ulikunitz/lz v0.6.11/go.mod h1:7LLNMF+PbobzOrHHNTrUu7Tq8jKDgahkRO5lyj3gNz0=
+github.com/ulikunitz/xz/v2 v2.0.0-dev.4 h1:RivfGjDWpWOZj2anqNhPJ34gV1oknryMhKYfHKWIiNo=
+github.com/ulikunitz/xz/v2 v2.0.0-dev.4/go.mod h1:Yx+GXjZb1l94JZzLIuGMG8+QP9BPW3GMJUEX95iQNDM=
+golang.org/x/mod v0.36.0 h1:JJjpVx6myfUsUdAzZuOSTTmRE0PfZeNWzzvKrP7amb4=
+golang.org/x/mod v0.36.0/go.mod h1:moc6ELqsWcOw5Ef3xVprK5ul/MvtVvkIXLziUOICjUQ=
+golang.org/x/sys v0.44.0 h1:ildZl3J4uzeKP07r2F++Op7E9B29JRUy+a27EibtBTQ=
+golang.org/x/sys v0.44.0/go.mod h1:4GL1E5IUh+htKOUEOaiffhrAeqysfVGipDYzABqnCmw=
