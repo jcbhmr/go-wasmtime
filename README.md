@@ -1,4 +1,6 @@
-# Installable Wasmtime for Go
+![🚧 Under construction 👷‍♂️](https://i.imgur.com/LEP2R3N.png)
+
+# Wasmtime for Go
 
 <table align=center><td>
 
@@ -67,3 +69,12 @@ go tool wasmtime --help
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=Go&logoColor=FFFFFF)
 
 This project wraps the [Wasmtime release binaries](https://github.com/bytecodealliance/wasmtime/releases).
+
+- `cmd/wasmtime` and `cmd/wasmtime-min` are Go binaries.
+- Wasmtime provides precompiled binaries for various platforms.
+- We download those binaries and package each separate one into its own Go module. This way when a user is on Windows x86-64, they only `go get` the `wasmtime-windows-amd64` and `wasmtime-min-windows-amd64` modules and not all the other platform binaries as well.
+- Since `wasmtime` and `wasmtime-min` are nice neat standalone binaries, we don't need to worry about anything else.
+- These binaries are too large to be stored on GitHub in a Git repository, so we generate them with `go generate` and ignore them with `.gitignore`.
+- These too-large Go modules are then zipped up and stored on GitHub as release artifacts.
+- We use ghmodproxy to point a custom Go module to a HTTPS Go module proxy that serves the release artifacts as Go modules.
+
